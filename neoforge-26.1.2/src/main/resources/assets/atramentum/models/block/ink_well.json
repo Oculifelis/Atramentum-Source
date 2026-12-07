@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "atramentum:block/ink_well",
+    "side": "atramentum:block/ink_well_side",
+    "bottom": "atramentum:block/ink_well_bottom",
+    "particle": "atramentum:block/ink_well_side"
+  }
+}

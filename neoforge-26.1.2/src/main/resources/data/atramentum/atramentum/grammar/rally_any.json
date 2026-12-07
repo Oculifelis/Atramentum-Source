@@ -1,0 +1,37 @@
+{
+  "verb": "Rally",
+  "noun": "*",
+  "effect": "rally",
+  "stats": {
+    "seconds": 3,
+    "speed_s": 0,
+    "damage": 2,
+    "radius": 3
+  },
+  "tiers": {
+    "faint": {
+      "seconds": 3,
+      "speed_s": 0,
+      "damage": 2,
+      "radius": 3
+    },
+    "clear": {
+      "seconds": 4,
+      "speed_s": 0,
+      "damage": 3,
+      "radius": 3
+    },
+    "deep": {
+      "seconds": 6,
+      "speed_s": 4,
+      "damage": 4,
+      "radius": 4
+    },
+    "indelible": {
+      "seconds": 8,
+      "speed_s": 6,
+      "damage": 6,
+      "radius": 5
+    }
+  }
+}

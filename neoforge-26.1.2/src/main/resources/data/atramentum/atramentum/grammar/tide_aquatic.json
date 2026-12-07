@@ -1,0 +1,32 @@
+{
+  "verb": "Tide",
+  "noun": "Aquatic",
+  "effect": "tide",
+  "stats": {
+    "swim": 0.25,
+    "oxygen": 1,
+    "damage": 2
+  },
+  "tiers": {
+    "faint": {
+      "swim": 0.25,
+      "oxygen": 1,
+      "damage": 2
+    },
+    "clear": {
+      "swim": 0.4,
+      "oxygen": 2,
+      "damage": 3
+    },
+    "deep": {
+      "swim": 0.6,
+      "oxygen": 3,
+      "damage": 4.5
+    },
+    "indelible": {
+      "swim": 1.0,
+      "oxygen": 4,
+      "damage": 6
+    }
+  }
+}

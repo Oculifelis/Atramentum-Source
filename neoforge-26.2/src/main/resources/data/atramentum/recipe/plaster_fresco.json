@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:clay_ball",
+    "minecraft:sand",
+    "minecraft:bone_meal"
+  ],
+  "result": {
+    "id": "atramentum:plaster_fresco",
+    "count": 2
+  }
+}

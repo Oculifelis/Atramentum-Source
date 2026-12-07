@@ -1,0 +1,6 @@
+{
+  "event": "room_habit",
+  "kind": "atramentum:keep",
+  "form": "nook",
+  "per_day": 4
+}

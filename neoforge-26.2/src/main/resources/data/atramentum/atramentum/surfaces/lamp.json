@@ -1,0 +1,8 @@
+{
+  "blocks": [
+    "#atramentum:lamps"
+  ],
+  "any_face": true,
+  "radius_mult": 1.5,
+  "days_mult": 1.0
+}

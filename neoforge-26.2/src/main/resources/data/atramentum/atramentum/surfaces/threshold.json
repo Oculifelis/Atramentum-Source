@@ -1,0 +1,8 @@
+{
+  "blocks": [
+    "#minecraft:doors"
+  ],
+  "any_face": true,
+  "radius_mult": 0.5,
+  "days_mult": 2.0
+}

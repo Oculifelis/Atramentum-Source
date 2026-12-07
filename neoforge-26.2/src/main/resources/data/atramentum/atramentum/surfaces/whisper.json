@@ -1,0 +1,11 @@
+{
+  "blocks": [
+    "minecraft:copper_block",
+    "minecraft:iron_bars",
+    "minecraft:chain",
+    "minecraft:cauldron"
+  ],
+  "any_face": true,
+  "radius_mult": 2.0,
+  "days_mult": 0.5
+}

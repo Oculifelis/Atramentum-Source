@@ -1,0 +1,31 @@
+# Changelog
+
+## Unreleased
+- Added the Ink Well, the Nib and Salt-Cured Vellum. Clear and stronger pages now need ink from a well, a nibbed Quill uses half as much, wet pages fade four times faster, and pages lifted onto salt-cured vellum stay dry.
+- Added Blotting Sand, which dries a page so a swap costs half the Ink Fatigue
+- Added Ash Ink, which writes the day on each page, and the Warm word, which keeps the holder from freezing in powder snow and sets foes alight in cold biomes
+- Added Rubbing Wax, which lifts a Faint page from stone bricks, bookshelves, bells, anvils and mossy cobblestone
+- Added Salt Mordant, which keeps a page at its tier when it fades
+- Added Stitched Folio, which stitches two noun pages into one waterproof page that names both
+- Added Etching Acid, which etches a page onto stone or glass for good
+- Added Shadow Ink, which writes only at night and lasts twice as long
+- Added the Marginalia Lens, which reads the sentence of a held page
+- Added Lantern Paper, which writes a place on a lamp that reaches half again as far
+- Added the Doorstep Seal, which writes a small long-lasting place on a door and turns back creatures of its noun
+- Added the Star Ledger and the Waning word, which reads the moon forecast and gives Night Vision
+- Added the Catalog Stamp, which marks a page with the day
+- Added Plaster Fresco, which writes a place on plaster that lasts four times as long
+- Added the Menu Card and the Sate word, which adds Saturation to every meal
+- Added the Lens Wipe, which clears the wear from a page
+- Added the Field Map, which names the strongest trace underfoot
+- Added the Foundry Stamp, which embosses a page onto metal, and the Toll word, which slows what the holder hits
+- Added Carbon Paper, which makes a worn copy of a page
+- Added Squid Sepia, a waterproof ink that also writes under water
+- Added Whisper Tube, which writes places that reach twice as far
+- Added Vellum Glider Patch, which repairs Elytra
+- Added Lightning-Struck Quill, a reusable quill made by lightning
+- Added Shipping Tag
+- Added Guestbook, which lists nearby guests
+- Added Codex of Concord, which lists sworn vows
+- Added New Moon Ink, and walking through a sealed door leaves a Threshold trace
+- Added Waning Blotting Sand, which dries a page fully so it binds worn with no Ink Fatigue, and dated pages show their day

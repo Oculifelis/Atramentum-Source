@@ -1,0 +1,29 @@
+{
+  "verb": "Keep",
+  "noun": "Wake",
+  "effect": "keep_drops",
+  "stats": {
+    "chance": 0.5,
+    "slots": 5,
+    "home": 1,
+    "home_radius": 24
+  },
+  "tiers": {
+    "faint": {
+      "chance": 0.5,
+      "slots": 5
+    },
+    "clear": {
+      "chance": 0.75,
+      "slots": 7
+    },
+    "deep": {
+      "chance": 1.0,
+      "slots": 9
+    },
+    "indelible": {
+      "chance": 1.0,
+      "slots": 9
+    }
+  }
+}

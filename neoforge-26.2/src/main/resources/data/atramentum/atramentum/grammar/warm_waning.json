@@ -1,0 +1,10 @@
+{
+  "verb": "Warm",
+  "noun": "",
+  "adjective": "Waning",
+  "effect": "potion",
+  "stats": {
+    "effect": "minecraft:night_vision"
+  },
+  "tiers": {}
+}

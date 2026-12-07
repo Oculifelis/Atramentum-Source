@@ -1,0 +1,6 @@
+{
+  "event": "damage",
+  "kind": "atramentum:falls",
+  "damage_tag": "#minecraft:is_fall",
+  "entity_tag": "minecraft:player"
+}

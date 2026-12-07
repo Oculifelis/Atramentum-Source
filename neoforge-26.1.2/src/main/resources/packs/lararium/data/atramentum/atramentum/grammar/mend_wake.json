@@ -1,0 +1,25 @@
+{
+  "verb": "Mend",
+  "noun": "Wake",
+  "effect": "mend_still",
+  "stats": {
+    "interval_s": 3,
+    "hearts": 0.5,
+    "home": 1,
+    "home_radius": 24
+  },
+  "tiers": {
+    "faint": {
+      "interval_s": 3
+    },
+    "clear": {
+      "interval_s": 2
+    },
+    "deep": {
+      "interval_s": 1.5
+    },
+    "indelible": {
+      "interval_s": 1
+    }
+  }
+}

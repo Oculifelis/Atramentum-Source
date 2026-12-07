@@ -1,0 +1,8 @@
+{
+  "blocks": [
+    "#minecraft:banners"
+  ],
+  "any_face": true,
+  "radius_mult": 1.0,
+  "days_mult": 1.0
+}

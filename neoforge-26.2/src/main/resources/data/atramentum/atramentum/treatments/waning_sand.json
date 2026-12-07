@@ -1,0 +1,6 @@
+{
+  "op": "flag",
+  "flags": [
+    "dry_full"
+  ]
+}

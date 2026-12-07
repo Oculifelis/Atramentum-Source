@@ -1,0 +1,27 @@
+{
+  "verb": "Tide",
+  "noun": "",
+  "effect": "tide",
+  "stats": {
+    "swim": 0.25,
+    "oxygen": 1
+  },
+  "tiers": {
+    "faint": {
+      "swim": 0.25,
+      "oxygen": 1
+    },
+    "clear": {
+      "swim": 0.4,
+      "oxygen": 2
+    },
+    "deep": {
+      "swim": 0.6,
+      "oxygen": 3
+    },
+    "indelible": {
+      "swim": 1.0,
+      "oxygen": 4
+    }
+  }
+}

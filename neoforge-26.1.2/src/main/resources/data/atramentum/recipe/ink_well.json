@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " N ",
+    "NBN",
+    " N "
+  ],
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "B": "minecraft:glass_bottle"
+  },
+  "result": {
+    "id": "atramentum:ink_well",
+    "count": 1
+  }
+}

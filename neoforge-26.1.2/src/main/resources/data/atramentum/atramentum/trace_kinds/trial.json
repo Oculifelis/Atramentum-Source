@@ -1,0 +1,10 @@
+{
+  "word": "Trial",
+  "part": "adjective",
+  "colour": "#9a6a2a",
+  "weight": 1,
+  "daily_cap": 1,
+  "half_life_days": 60,
+  "glyph": 23,
+  "element": "fundamentum:air"
+}

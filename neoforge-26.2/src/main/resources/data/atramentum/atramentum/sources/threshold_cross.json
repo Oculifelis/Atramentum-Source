@@ -1,0 +1,6 @@
+{
+  "event": "threshold_cross",
+  "kind": "atramentum:threshold",
+  "weight": 0.1,
+  "daily_cap": 2
+}

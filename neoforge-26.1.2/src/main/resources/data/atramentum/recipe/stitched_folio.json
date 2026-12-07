@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:string",
+    "minecraft:leather",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "atramentum:stitched_folio",
+    "count": 1
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "op": "read",
+  "source": "guests",
+  "keep": true
+}

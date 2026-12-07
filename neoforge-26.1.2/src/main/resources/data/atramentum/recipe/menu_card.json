@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:bread",
+    "minecraft:ink_sac"
+  ],
+  "result": {
+    "id": "atramentum:menu_card",
+    "count": 1
+  }
+}

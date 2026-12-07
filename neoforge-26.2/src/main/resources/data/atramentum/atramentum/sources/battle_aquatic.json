@@ -1,0 +1,6 @@
+{
+  "event": "mob_death",
+  "kind": "atramentum:battle/aquatic",
+  "entity_tag": "#fundamentum:creature/aquatic",
+  "order": 40
+}

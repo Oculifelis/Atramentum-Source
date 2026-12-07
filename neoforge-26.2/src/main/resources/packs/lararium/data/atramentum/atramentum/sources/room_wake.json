@@ -1,0 +1,4 @@
+{
+  "event": "room_wake",
+  "kind": "atramentum:wake"
+}

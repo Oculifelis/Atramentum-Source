@@ -1,0 +1,22 @@
+{
+  "verb": "Mend",
+  "noun": "*",
+  "effect": "mend_kill",
+  "stats": {
+    "hearts": 0.75
+  },
+  "tiers": {
+    "faint": {
+      "hearts": 0.75
+    },
+    "clear": {
+      "hearts": 1.125
+    },
+    "deep": {
+      "hearts": 1.5
+    },
+    "indelible": {
+      "hearts": 2.25
+    }
+  }
+}

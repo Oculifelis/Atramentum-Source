@@ -1,0 +1,23 @@
+{
+  "verb": "Gaze",
+  "noun": "*",
+  "effect": "gaze",
+  "stats": {
+    "radius": 6,
+    "seconds": 3
+  },
+  "tiers": {
+    "faint": {
+      "radius": 6
+    },
+    "clear": {
+      "radius": 8
+    },
+    "deep": {
+      "radius": 10
+    },
+    "indelible": {
+      "radius": 12
+    }
+  }
+}

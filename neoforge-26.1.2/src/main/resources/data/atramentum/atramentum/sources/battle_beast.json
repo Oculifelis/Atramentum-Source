@@ -1,0 +1,6 @@
+{
+  "event": "mob_death",
+  "kind": "atramentum:battle/beast",
+  "entity_tag": "#fundamentum:creature/beast",
+  "order": 60
+}

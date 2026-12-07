@@ -1,0 +1,10 @@
+{
+  "word": "Aquatic",
+  "part": "noun",
+  "colour": "#1f4250",
+  "weight": 1,
+  "daily_cap": 16,
+  "half_life_days": 10,
+  "glyph": 4,
+  "creature": "aquatic"
+}

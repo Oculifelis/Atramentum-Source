@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:string",
+    "minecraft:white_wool"
+  ],
+  "result": {
+    "id": "atramentum:lens_wipe",
+    "count": 2
+  }
+}

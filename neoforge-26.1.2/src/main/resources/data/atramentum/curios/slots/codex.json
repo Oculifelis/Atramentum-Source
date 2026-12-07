@@ -1,0 +1,8 @@
+{
+  "size": 1,
+  "order": 90,
+  "icon": "atramentum:slot/empty_codex_slot",
+  "validators": [
+    "curios:tag"
+  ]
+}

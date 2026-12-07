@@ -1,0 +1,10 @@
+{
+  "word": "Threshold",
+  "part": "adjective",
+  "colour": "#5a2a7a",
+  "weight": 1,
+  "daily_cap": 1,
+  "half_life_days": 60,
+  "glyph": 24,
+  "element": "fundamentum:arcane"
+}

@@ -1,0 +1,24 @@
+{
+  "verb": "Strike",
+  "noun": "Illager",
+  "effect": "strike",
+  "stats": {
+    "damage": 2
+  },
+  "tiers": {
+    "faint": {
+      "damage": 2
+    },
+    "clear": {
+      "damage": 3
+    },
+    "deep": {
+      "damage": 4.5,
+      "knockback": 0.5
+    },
+    "indelible": {
+      "damage": 6,
+      "knockback": 0.5
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stone",
+    "minecraft:deepslate",
+    "minecraft:cobblestone",
+    "minecraft:stone_bricks",
+    "minecraft:smooth_stone",
+    "minecraft:glass",
+    "minecraft:obsidian",
+    "minecraft:iron_block"
+  ]
+}

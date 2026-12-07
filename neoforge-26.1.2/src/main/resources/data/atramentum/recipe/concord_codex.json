@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:gold_ingot",
+    "minecraft:ink_sac"
+  ],
+  "result": {
+    "id": "atramentum:concord_codex",
+    "count": 1
+  }
+}

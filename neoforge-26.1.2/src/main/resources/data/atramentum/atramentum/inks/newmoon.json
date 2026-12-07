@@ -1,0 +1,9 @@
+{
+  "item": "atramentum:newmoon_ink",
+  "colour": "#101420",
+  "ink_days_mult": 3.0,
+  "flags": [],
+  "charges": 4,
+  "well": 1,
+  "phase_only": "new"
+}

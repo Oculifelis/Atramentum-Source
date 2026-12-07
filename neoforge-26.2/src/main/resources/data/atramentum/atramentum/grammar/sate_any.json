@@ -1,0 +1,22 @@
+{
+  "verb": "Sate",
+  "noun": "*",
+  "effect": "mend_kill",
+  "stats": {
+    "hearts": 0.5
+  },
+  "tiers": {
+    "faint": {
+      "hearts": 0.5
+    },
+    "clear": {
+      "hearts": 1
+    },
+    "deep": {
+      "hearts": 1.5
+    },
+    "indelible": {
+      "hearts": 2
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "structure": "minecraft:ancient_city",
+  "kind": "atramentum:silence",
+  "count": 72,
+  "per_chunk": 2
+}

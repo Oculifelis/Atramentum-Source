@@ -1,0 +1,10 @@
+{
+  "permanent": true,
+  "any_face": false,
+  "blocks": [
+    "#atramentum:etchable"
+  ],
+  "radius_mult": 0.5,
+  "max_pages": 1,
+  "uncapped": true
+}

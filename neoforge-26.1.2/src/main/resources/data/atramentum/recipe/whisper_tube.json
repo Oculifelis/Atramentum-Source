@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:copper_ingot",
+    "minecraft:paper",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "atramentum:whisper_tube",
+    "count": 1
+  }
+}

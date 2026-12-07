@@ -1,0 +1,6 @@
+{
+  "structure": "#minecraft:ruined_portal",
+  "kind": "atramentum:threshold",
+  "count": 24,
+  "per_chunk": 1
+}

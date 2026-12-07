@@ -1,0 +1,22 @@
+{
+  "verb": "Watch",
+  "noun": "*",
+  "effect": "watch",
+  "stats": {
+    "radius": 8
+  },
+  "tiers": {
+    "faint": {
+      "radius": 8
+    },
+    "clear": {
+      "radius": 12
+    },
+    "deep": {
+      "radius": 16
+    },
+    "indelible": {
+      "radius": 24
+    }
+  }
+}

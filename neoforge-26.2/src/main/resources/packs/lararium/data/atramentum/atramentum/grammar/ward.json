@@ -1,0 +1,27 @@
+{
+  "verb": "Ward",
+  "noun": "",
+  "effect": "ward_projectile",
+  "stats": {
+    "reduce": 0.15,
+    "resist": 0.2
+  },
+  "tiers": {
+    "faint": {
+      "reduce": 0.15,
+      "resist": 0.2
+    },
+    "clear": {
+      "reduce": 0.25,
+      "resist": 0.35
+    },
+    "deep": {
+      "reduce": 0.4,
+      "resist": 0.5
+    },
+    "indelible": {
+      "reduce": 0.6,
+      "resist": 0.75
+    }
+  }
+}

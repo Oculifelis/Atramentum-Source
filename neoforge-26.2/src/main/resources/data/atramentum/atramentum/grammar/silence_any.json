@@ -1,0 +1,22 @@
+{
+  "verb": "Silence",
+  "noun": "*",
+  "effect": "silence",
+  "stats": {
+    "reach": 12
+  },
+  "tiers": {
+    "faint": {
+      "reach": 12
+    },
+    "clear": {
+      "reach": 8
+    },
+    "deep": {
+      "reach": 5
+    },
+    "indelible": {
+      "reach": 3
+    }
+  }
+}

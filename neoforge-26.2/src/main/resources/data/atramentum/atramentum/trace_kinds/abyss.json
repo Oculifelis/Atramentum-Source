@@ -1,0 +1,10 @@
+{
+  "word": "Abyss",
+  "part": "adjective",
+  "colour": "#16304a",
+  "weight": 0.5,
+  "daily_cap": 1,
+  "half_life_days": 60,
+  "glyph": 33,
+  "element": "fundamentum:shadow"
+}

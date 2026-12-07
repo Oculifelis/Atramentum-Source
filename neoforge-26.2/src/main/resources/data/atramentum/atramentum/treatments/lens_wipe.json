@@ -1,0 +1,6 @@
+{
+  "op": "unflag",
+  "unflags": [
+    "worn"
+  ]
+}

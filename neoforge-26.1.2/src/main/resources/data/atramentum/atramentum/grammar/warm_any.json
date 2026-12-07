@@ -1,0 +1,23 @@
+{
+  "verb": "Warm",
+  "noun": "*",
+  "effect": "warm_hit",
+  "stats": {
+    "fire_s": 1,
+    "below": 0.15
+  },
+  "tiers": {
+    "faint": {
+      "fire_s": 1
+    },
+    "clear": {
+      "fire_s": 1.5
+    },
+    "deep": {
+      "fire_s": 2
+    },
+    "indelible": {
+      "fire_s": 3
+    }
+  }
+}

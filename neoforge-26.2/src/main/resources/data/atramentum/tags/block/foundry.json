@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:iron_block",
+    "minecraft:copper_block",
+    "minecraft:bell",
+    "minecraft:anvil",
+    {
+      "id": "fulgurum:conductive_tile",
+      "required": false
+    },
+    {
+      "id": "fulgurum:calcined_saltstone_bricks",
+      "required": false
+    }
+  ]
+}

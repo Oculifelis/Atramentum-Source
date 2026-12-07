@@ -1,0 +1,6 @@
+{
+  "event": "mob_death",
+  "kind": "atramentum:battle/illager",
+  "entity_tag": "#fundamentum:creature/illager",
+  "order": 30
+}

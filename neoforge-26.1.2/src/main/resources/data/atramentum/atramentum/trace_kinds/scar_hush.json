@@ -1,0 +1,9 @@
+{
+  "word": "Hush",
+  "part": "verb",
+  "colour": "#0e3a40",
+  "weight": 256,
+  "daily_cap": 256,
+  "half_life_days": 1000000,
+  "glyph": 27
+}

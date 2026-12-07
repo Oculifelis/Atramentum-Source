@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.oculifelis.atramentum.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["FireBlockMixin"],
+  "client": ["TestMouseGuard"],
+  "injectors": {"defaultRequire": 1}
+}

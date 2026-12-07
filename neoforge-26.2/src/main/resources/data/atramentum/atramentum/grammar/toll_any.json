@@ -1,0 +1,22 @@
+{
+  "verb": "Toll",
+  "noun": "*",
+  "effect": "toll",
+  "stats": {
+    "slow_s": 1
+  },
+  "tiers": {
+    "faint": {
+      "slow_s": 1
+    },
+    "clear": {
+      "slow_s": 1.5
+    },
+    "deep": {
+      "slow_s": 2
+    },
+    "indelible": {
+      "slow_s": 3
+    }
+  }
+}

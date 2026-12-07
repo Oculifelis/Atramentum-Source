@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:honeycomb",
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "id": "atramentum:rubbing_wax",
+    "count": 2
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "event": "mob_death",
+  "kind": "atramentum:battle/arthropod",
+  "entity_tag": "#fundamentum:creature/arthropod",
+  "order": 20
+}

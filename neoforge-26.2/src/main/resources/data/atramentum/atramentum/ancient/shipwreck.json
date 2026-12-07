@@ -1,0 +1,6 @@
+{
+  "structure": "#minecraft:shipwreck",
+  "kind": "atramentum:tide",
+  "count": 16,
+  "per_chunk": 1
+}

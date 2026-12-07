@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "atramentum:blank_vellum",
+    "minecraft:dried_kelp",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "atramentum:salt_cured_vellum",
+    "count": 1
+  }
+}

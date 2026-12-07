@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:ink_sac",
+    "minecraft:obsidian",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "atramentum:newmoon_ink",
+    "count": 1
+  }
+}

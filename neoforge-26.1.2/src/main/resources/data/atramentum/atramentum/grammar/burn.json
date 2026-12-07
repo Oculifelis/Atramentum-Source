@@ -1,0 +1,23 @@
+{
+  "verb": "Burn",
+  "noun": "",
+  "effect": "burn",
+  "stats": {
+    "chance": 0.1,
+    "seconds": 3
+  },
+  "tiers": {
+    "faint": {
+      "chance": 0.1
+    },
+    "clear": {
+      "chance": 0.15
+    },
+    "deep": {
+      "chance": 0.22
+    },
+    "indelible": {
+      "chance": 0.3
+    }
+  }
+}

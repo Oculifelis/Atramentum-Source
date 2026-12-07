@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:leather",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "atramentum:codex",
+    "count": 1
+  }
+}

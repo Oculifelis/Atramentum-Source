@@ -1,0 +1,5 @@
+{
+  "event": "block_break",
+  "kind": "atramentum:mining",
+  "block_tag": "#minecraft:mineable/pickaxe"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:glow_ink_sac",
+    "minecraft:clock"
+  ],
+  "result": {
+    "id": "atramentum:star_ledger",
+    "count": 1
+  }
+}

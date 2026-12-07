@@ -1,0 +1,24 @@
+{
+  "verb": "Echo",
+  "noun": "*",
+  "effect": "echo",
+  "stats": {
+    "chance": 0.35,
+    "fraction": 0.5,
+    "delay_ticks": 8
+  },
+  "tiers": {
+    "faint": {
+      "chance": 0.35
+    },
+    "clear": {
+      "chance": 0.5
+    },
+    "deep": {
+      "chance": 0.7
+    },
+    "indelible": {
+      "chance": 1.0
+    }
+  }
+}

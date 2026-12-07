@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:terracotta",
+    "minecraft:calcite",
+    "minecraft:smooth_quartz",
+    "minecraft:white_concrete",
+    "minecraft:clay"
+  ]
+}

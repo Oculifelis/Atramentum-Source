@@ -1,0 +1,27 @@
+{
+  "verb": "Wither",
+  "noun": "*",
+  "effect": "wither",
+  "stats": {
+    "seconds": 3,
+    "amplifier": 0
+  },
+  "tiers": {
+    "faint": {
+      "seconds": 3,
+      "amplifier": 0
+    },
+    "clear": {
+      "seconds": 4,
+      "amplifier": 0
+    },
+    "deep": {
+      "seconds": 5,
+      "amplifier": 1
+    },
+    "indelible": {
+      "seconds": 6,
+      "amplifier": 1
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "verb": "Burn",
+  "noun": "Undead",
+  "effect": "burn",
+  "stats": {
+    "chance": 1,
+    "seconds": 3
+  },
+  "tiers": {
+    "faint": {
+      "seconds": 3
+    },
+    "clear": {
+      "seconds": 4
+    },
+    "deep": {
+      "seconds": 6
+    },
+    "indelible": {
+      "seconds": 8
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "clear",
+  "threshold": 16,
+  "alpha": 0.45,
+  "multiplier": 1.6
+}

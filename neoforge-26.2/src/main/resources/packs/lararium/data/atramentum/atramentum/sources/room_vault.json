@@ -1,0 +1,6 @@
+{
+  "event": "room_habit",
+  "kind": "atramentum:ward",
+  "form": "vault",
+  "per_day": 4
+}

@@ -1,0 +1,24 @@
+{
+  "verb": "Break",
+  "noun": "",
+  "adjective": "Abyss",
+  "effect": "break",
+  "stats": {
+    "speed": 1.2,
+    "submerged": 1
+  },
+  "tiers": {
+    "faint": {
+      "speed": 1.2
+    },
+    "clear": {
+      "speed": 1.4
+    },
+    "deep": {
+      "speed": 1.6
+    },
+    "indelible": {
+      "speed": 2.0
+    }
+  }
+}
