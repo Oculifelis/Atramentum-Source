@@ -1,5 +1,0 @@
-{
-  "event": "damage",
-  "kind": "atramentum:drowned",
-  "damage_tag": "#minecraft:is_drowning"
-}

@@ -1,6 +1,0 @@
-{
-  "event": "stat",
-  "kind": "atramentum:rally",
-  "stat": "minecraft:custom/minecraft:raid_win",
-  "label": "atramentum.jei.source.raid_win"
-}

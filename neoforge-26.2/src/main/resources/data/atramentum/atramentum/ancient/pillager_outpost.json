@@ -1,6 +1,0 @@
-{
-  "structure": "minecraft:pillager_outpost",
-  "kind": "atramentum:siege",
-  "count": 20,
-  "per_chunk": 1
-}

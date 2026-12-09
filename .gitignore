@@ -3,5 +3,16 @@
 **/run/
 **/run-*/
 libs/
+reference/
+previews/
+evidence/
+dist/
 *.log
+__pycache__/
+*.pyc
 *.lock
+*.wait
+/DECISIONS.md
+art/donors/
+art/direction-r1/spec.json
+/tools/wkdo.sh

@@ -1,5 +1,0 @@
-{
-  "event": "damage",
-  "kind": "atramentum:frost",
-  "damage_tag": "#minecraft:is_freezing"
-}
