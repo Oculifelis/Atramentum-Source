@@ -1,8 +1,0 @@
-{
-  "items": [
-    "atramentum:codex"
-  ],
-  "effect": "atramentum:ink_fatigue",
-  "duration": 200,
-  "trigger": "finish"
-}

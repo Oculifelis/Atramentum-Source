@@ -1,9 +1,0 @@
-{
-  "item": "atramentum:shadow_ink",
-  "colour": "#1c1a2c",
-  "ink_days_mult": 2.0,
-  "flags": [],
-  "charges": 4,
-  "well": 1,
-  "night_only": true
-}

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "atramentum:item/salt_cured_vellum"
-  }
-}

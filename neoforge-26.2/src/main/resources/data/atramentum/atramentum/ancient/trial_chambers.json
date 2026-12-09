@@ -1,6 +1,0 @@
-{
-  "structure": "minecraft:trial_chambers",
-  "kind": "atramentum:trial",
-  "count": 40,
-  "per_chunk": 2
-}
